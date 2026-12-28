@@ -15,6 +15,7 @@ A 5% sample gave 15,939 complaints. After removing 4,105 duplicates,
 2. Stratified 80/20 train-test split
 3. TF-IDF (words and word pairs)
 4. Logistic Regression with balanced class weights
+5. Predictions below 50% confidence are flagged for human review
 
 ## Results
 | Metric | Score |
