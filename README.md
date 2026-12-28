@@ -1,5 +1,4 @@
 # smart-complaint-routing
-# Smart Complaint Routing
 
 Predicts the product category of a bank complaint from its text,
 so it can be sent to the right team.
